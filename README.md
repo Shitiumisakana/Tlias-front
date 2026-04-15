@@ -20,3 +20,27 @@ Tlias-nginx
 ├── conf             # Nginx 配置文件 (nginx.conf)
 ├── logs             # 运行日志
 └── README.md        # 项目说明文档
+
+---
+
+## 🚀 快速开始
+
+### 1\. 环境准备
+
+* 确保本地已安装 **Nginx**。
+* 确保后端微服务（Gateway, Auth, Student 等）已启动并正常运行。
+
+### 2\. 本地部署
+
+1. 将本项目代码克隆或解压到你的 Nginx 运行目录下（或在 `nginx.conf` 中指定本目录路径）。
+2. 修改 `conf/nginx.conf`：
+
+* 配置 `upstream` 指向后端的 **Spring Cloud Gateway (默认 9527)**。
+* 配置静态资源路径 `root` 为当前项目下的 `html` 目录。
+3. 启动 Nginx 服务：
+
+Bash
+
+```
+nginx.exe
+```
